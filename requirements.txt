@@ -1,0 +1,9 @@
+undetected-chromedriver==3.5.4
+selenium==4.16.0
+beautifulsoup4==4.12.2
+lxml==4.9.3
+django==4.2.7
+djangorestframework==3.14.0
+channels==4.0.0
+channels-redis==4.1.0
+redis==5.0.1
